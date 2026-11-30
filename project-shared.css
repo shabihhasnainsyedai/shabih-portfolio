@@ -9,7 +9,7 @@
   --accent3: #34d399;
   --text: #f0f0f5;
   --text-muted: #8888a0;
-  --text-dim: #454558;
+  --text-dim: #7a7a94;
   --font-display: 'Syne', sans-serif;
   --font-body: 'Inter', sans-serif;
   --r: 14px;
@@ -20,7 +20,7 @@
   --bg: #f4f4f9; --surface: #ffffff; --surface2: #ededf5;
   --border: rgba(0,0,0,0.07); --border-strong: rgba(0,0,0,0.13);
   --accent: #3b6ef0; --accent2: #7c3aed; --accent3: #059669;
-  --text: #0a0a14; --text-muted: #4a4a68; --text-dim: #9898b8;
+  --text: #0a0a14; --text-muted: #4a4a68; --text-dim: #5f6580;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -134,3 +134,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(9,9,15,0.85)
 .img-ph-icon{font-size:32px;opacity:.35}
 
 @media(max-width:700px){.ba-grid{grid-template-columns:1fr}.stat-strip{grid-template-columns:1fr 1fr}.pnav-btn{max-width:100%}.proj-nav-bar{flex-direction:column}}
+
+/* light-theme legibility: darker red for before-values */
+html[data-theme="light"] .tr-before .tr-num{color:#c62828}
+html[data-theme="light"] .ba-card.before .ba-label{color:#c62828}
